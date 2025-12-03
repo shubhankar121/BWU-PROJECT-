@@ -1,0 +1,38 @@
+SupplyChain-DApp/
+│
+├── contracts/
+│   ├── Migrations.sol
+│   └── SupplyChain.sol
+│
+├── migrations/
+│   ├── 1_initial_migration.js
+│   └── 2_deploy_supplychain.js
+│
+├── client/
+│   ├── package.json
+│   ├── src/
+│   │   ├── App.js
+│   │   ├── index.js
+│   │   ├── ethereum/
+│   │   │   └── contract.js
+│   │   ├── components/
+│   │   │   ├── ConnectWallet.jsx
+│   │   │   ├── RoleAdmin.jsx
+│   │   │   ├── Manufacturer.jsx
+│   │   │   ├── ThirdParty.jsx
+│   │   │   ├── DeliveryHub.jsx
+│   │   │   ├── Customer.jsx
+│   │   │   └── Explorer.jsx
+│   │   ├── styles/
+│   │   │   └── main.css
+│   │   └── utils/
+│   │       └── states.js
+│   └── public/
+│       └── index.html
+│
+├── test/
+│   └── supplychain.test.js
+│
+├── truffle-config.js
+├── package.json
+└── README.md

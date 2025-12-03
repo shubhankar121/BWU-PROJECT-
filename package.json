@@ -1,0 +1,13 @@
+{
+  "name": "supplychain-dapp",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "truffle:compile": "truffle compile",
+    "truffle:migrate": "truffle migrate",
+    "truffle:test": "truffle test"
+  },
+  "devDependencies": {
+    "truffle": "^5.11.5"
+  }
+}
